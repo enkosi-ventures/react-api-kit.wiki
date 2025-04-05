@@ -410,7 +410,7 @@ export declare function startPolling<T = any>(options: PollingOptions<T>): Polli
 
 ## 5. Implementation Roadmap
 
-1. **Stage 1: Project Setup and Configuration** (Weeks 1-2)
+1. **[[Stage 1: Project Setup and Configuration|Implementation-Plan:-Stage-1]]** (Weeks 1-2)
     - Establish monorepo structure for `@react-api-kit/core` package
     - Configure base tooling (TypeScript, ESLint, Prettier, ViTest, Rollup)
     - Set up CI/CD pipeline (GitHub Actions)
