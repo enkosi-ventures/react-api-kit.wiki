@@ -408,14 +408,14 @@ export declare function startPolling<T = any>(options: PollingOptions<T>): Polli
 
 ## 5. Implementation Roadmap
 
-1. **[[Stage 1: Project Setup and Configuration|Stage-1:-Project-Setup-and-Configuration]]**
+1. **[[Stage 1: Project Setup and Configuration]]**
     - Establish monorepo structure for `@react-api-kit/core` package
     - Configure base tooling (TypeScript, ESLint, Prettier, ViTest, Rollup)
     - Set up CI/CD pipeline (GitHub Actions)
     - Add core dependencies (axios, zustand) and peer dependencies
     - **Milestone M1:** Functioning monorepo with build process, testing framework, and linting configured
 
-2. **[[Stage 2: Platform Abstraction Layer|Stage-2:-Platform-Abstraction-Layer]]**
+2. **[[Stage 2: Platform Abstraction Layer]]**
     - Implement platform detection mechanism (`PlatformManager`)
     - Develop platform-specific implementations for:
         - `IStorage`: Memory and secure encrypted storage for Web/RN
@@ -424,7 +424,7 @@ export declare function startPolling<T = any>(options: PollingOptions<T>): Polli
     - Create encryption utilities for web secure storage
     - **Milestone M2:** Complete platform abstraction with working implementations for both platforms
 
-3. **[[Stage 3: Internal State Management|Stage-3:-Internal-State-Management]]**
+3. **[[Stage 3: Internal State Management]]**
     - Implement internal Zustand store with defined state slices
     - Create selective React hooks for state consumption:
         - `useAuthState`
@@ -433,7 +433,7 @@ export declare function startPolling<T = any>(options: PollingOptions<T>): Polli
     - Implement state reset functionality (for logout)
     - **Milestone M3:** Internal state management operational with working hooks
 
-4. **[[Stage 4: Core Authentication & Token Management|Stage-4:-Core-Authentication-&-Token-Management-(Unified)]]**
+4. **[[Stage 4: Core Authentication & Token Management (Unified)]]**
     - Implement `AuthenticationManager` supporting all authentication types
     - Create internal HTTP requester for auth-specific backend calls
     - Implement JWT token handling (login, validation, storage)
@@ -443,7 +443,7 @@ export declare function startPolling<T = any>(options: PollingOptions<T>): Polli
     - Integrate with platform abstraction and state management
     - **Milestone M4:** Complete authentication flows for all auth types, with secure storage and token refresh
 
-5. **[[Stage 5: HTTP Client Integration|Stage-5:-HTTP-Client-Integration]]**
+5. **[[Stage 5: HTTP Client Integration]]**
     - Develop main HTTP client (Axios wrapper)
     - Implement request/response interceptors for token attachment and refresh triggering
     - Create request queue for managing requests during token refresh
@@ -453,7 +453,7 @@ export declare function startPolling<T = any>(options: PollingOptions<T>): Polli
     - Add optional caching and request deduplication
     - **Milestone M5:** Fully functional HTTP client with authentication integration
 
-6. **[[Stage 6: Polling Service Implementation|Stage-6:-Polling-Service-Implementation]]**
+6. **[[Stage 6: Polling Service Implementation]]**
     - Implement `startPolling` function using HTTP client
     - Create configurable backoff strategies (exponential, linear, fibonacci, fixed)
     - Add termination conditions and cancellation support
