@@ -33,7 +33,7 @@ Follow the progress and details of each implementation stage:
 
 Interested in contributing or setting up the project for development?
 
-*   **[[Contribution Guidelines|CONTRIBUTING]]**: Please read our contribution guidelines before submitting issues or pull requests. This covers code style (ESLint/Prettier), commit messages, and the PR process. *(Note: Assumes you have a CONTRIBUTING.md page or will link directly to the file in the repo)*
+*   **[Contribution Guidelines](https://github.com/enkosi-ventures/react-api-kit/blob/main/CONTRIBUTING.md)**: Please read our contribution guidelines before submitting issues or pull requests. This covers code style (ESLint/Prettier), commit messages, and the PR process.
 *   **Development Setup:** Refer to the root `README.md` in the [main repository](https://github.com/enkosi-ventures/react-api-kit) for instructions on installing dependencies and running common commands (`npm install`, `npm test`, `npm run build`, etc.).
 
 ---
