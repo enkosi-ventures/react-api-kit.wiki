@@ -415,7 +415,7 @@ export declare function startPolling<T = any>(options: PollingOptions<T>): Polli
     - Add core dependencies (axios, zustand) and peer dependencies
     - **Milestone M1:** Functioning monorepo with build process, testing framework, and linting configured
 
-2. **[[Stage 2: Platform Abstraction Layer|Stage-2:-Platform-Abstraction-Layer]]** (Weeks 3-5)
+2. **[[Stage 2: Platform Abstraction Layer|Stage-2:-Platform-Abstraction-Layer]]**
     - Implement platform detection mechanism (`PlatformManager`)
     - Develop platform-specific implementations for:
         - `IStorage`: Memory and secure encrypted storage for Web/RN
@@ -461,7 +461,7 @@ export declare function startPolling<T = any>(options: PollingOptions<T>): Polli
     - Integrate with operation state tracking
     - **Milestone M6:** Complete polling service with configurable options
 
-7. **Testing, Documentation & Release** (Weeks 17-20)
+7. **Testing, Documentation & Release**
     - Write comprehensive unit and integration tests
     - Create thorough security tests for authentication flows
     - Develop detailed documentation:
