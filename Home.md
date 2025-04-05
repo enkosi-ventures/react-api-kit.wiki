@@ -21,11 +21,9 @@ Follow the progress and details of each implementation stage:
 1.  **[[Stage 1: Project Setup and Configuration]]**
 2.  **[[Stage 2: Platform Abstraction Layer]]**
 3.  **[[Stage 3: Internal State Management]]**
-4.  **[[Stage 4: Core Authentication & Token Management]]**
+4.  **[[Stage 4: Core Authentication & Token Management (Unified)]]**
 5.  **[[Stage 5: HTTP Client Integration]]**
 6.  **[[Stage 6: Polling Service Implementation]]**
-7.  **[[Stage 7: Testing, Documentation & Release]]**
-8.  **[[Stage 8: Release & Support Strategy]]**
 
 ---
 
