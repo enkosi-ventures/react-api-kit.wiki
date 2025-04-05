@@ -482,8 +482,6 @@ export declare function startPolling<T = any>(options: PollingOptions<T>): Polli
 
 ## 6. Security Model Addendum: Storage
 
-*(This section incorporates the simplified storage model derived from the critique)*
-
 - **Strategies:** The kit supports two primary `storageType` strategies:
     - `memory`: (Default for Web) Tokens/state stored in JS memory, lost on refresh. Most secure client-side web option.
     - `secure`: (Default for RN, Opt-in for Web) Uses the `IStorage` platform abstraction for persistent, encrypted storage.
