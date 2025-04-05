@@ -25,6 +25,8 @@ Follow the progress and details of each implementation stage:
 5.  **[[Stage 5: HTTP Client Integration]]**
 6.  **[[Stage 6: Polling Service Implementation]]**
 
+(Stages should only be marked as complete once CI is passing successfully)
+
 ---
 
 ## Development & Contribution
