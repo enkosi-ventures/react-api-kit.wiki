@@ -1,5 +1,3 @@
-# React API Kit Specification
-
 ## 1. Overview and Objectives
 
 - **Project Name:** React API Kit
